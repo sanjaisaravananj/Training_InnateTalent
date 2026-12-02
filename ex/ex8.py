@@ -1,0 +1,10 @@
+stuname = input()
+mark1 = int(input())
+mark2 = int(input())
+mark3 = int(input())
+mark4 = int(input())
+mark5 = int(input())
+print(f"Student Name: {stuname}")
+print(f"Total Marks: {mark1+mark2+mark3+mark4+mark5}")
+Avg= (mark1+mark2+mark3+mark4+mark5)/5
+print(f"Average Marks: {Avg:.2f}")
