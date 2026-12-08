@@ -1,0 +1,21 @@
+n, k = map(int, input().split())
+
+def count_divisors(num):
+    count = 0
+
+    for i in range(1, int(num ** 0.5) + 1):
+        if num % i == 0:
+            if i == num // i:
+                count += 1
+            else:
+                count += 2
+
+    return count
+
+
+while True:
+    n += 1
+
+    if count_divisors(n) == k:
+        print(n)
+        break
